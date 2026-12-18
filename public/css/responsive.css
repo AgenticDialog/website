@@ -100,7 +100,7 @@
   .fancy-banner-three h2 {font-size: 70px;}
   .hero-banner-four .hero-heading {font-size: 70px;}
   .hero-banner-four .video-wrapper .video-content {max-height: 580px;}
-  .title-three h2 {font-size: 55px;}
+  .title-three h1, .title-three h2 {font-size: 55px;}
   .block-feature-eleven .feature-block h3 {font-size: 38px;}
   .feedback-section-five .slider-wrapper {width: 80vw;}
   .feedback-card-three blockquote {font-size: 24px; margin-bottom: 80px;}
@@ -474,7 +474,7 @@
   .fancy-banner-three h2 {font-size: 55px;}
   .hero-banner-four .hero-heading {font-size: 55px;}
   .hero-banner-four .video-wrapper .video-content {max-height: 450px;}
-  .title-three h2 {font-size: 46px; line-height: 1.1em;}
+  .title-three h1, .title-three h2 {font-size: 46px; line-height: 1.1em;}
   .app-integration-three .logo-wrapper .logo-box {width: 150px; height: 150px;}
   .block-feature-twelve .slider-wrapper {max-height: 550px; width: 65vw;}
   .hero-banner-five .hero-heading {font-size: 60px;}
@@ -545,7 +545,7 @@
   .hero-banner-four .hero-heading {font-size: 42px; line-height: 1.1em;}
   .hero-banner-four .video-wrapper .video-content {max-height: 450px;}
   .hero-banner-four .video-wrapper form {width: calc(100% - 30px);}
-  .title-three h2 {font-size: 36px; line-height: 1.12em; letter-spacing: -1px;}
+  .title-three h1, .title-three h2 {font-size: 36px; line-height: 1.12em; letter-spacing: -1px;}
   .feedback-section-five .slider-wrapper {width: 100%; margin-top: 40px;}
   .feedback-section-five .slider-arrows {position: static; margin-top: 30px;}
   .blog-meta-two .read-more {margin: 20px 0 0;}

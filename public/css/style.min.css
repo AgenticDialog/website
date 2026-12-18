@@ -2282,7 +2282,7 @@ p {
   margin-bottom: 12px;
 }
 
-.title-three h2 {
+.title-three h1, .title-three h2 {
   font-family: "Montserrat", sans-serif;
   font-size: 72px;
   line-height: 1.1em;
