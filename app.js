@@ -7,6 +7,11 @@ require("dotenv").config();
 const emailRoutes = require("./routes/emailRoutes");
 const mailRoutes = require("./routes/formRoutes");
 
+// Send www.agenticdialog.com to agenticdialog.com (301), keeping the path
+app.use((req, res, next) =>
+  req.hostname && req.hostname.startsWith('www.')
+    ? res.redirect(301, `https://agenticdialog.com${req.originalUrl}`)
+    : next());
 
 app.use(express.json());
 app.use(cors());
