@@ -9,17 +9,6 @@
 (function ($) {
   "use strict";
 
-  // ------------------------ Switcher
-  if ($("body").length) {
-    $("body").append('<a href="index-dark.html" id="switcher" class="d-flex align-items-center justify-content-center" title="Dark Version"><i class="bi bi-moon-stars-fill"></i></a>');
-    if ($('html').attr('data-bs-theme') === 'dark') {
-      $('#switcher').attr({
-        'href': 'index.html',
-        'title': 'Light Version'
-      });
-    }
-  }
-
   // ----------------- One Page Nav
   if($(".one-page-menu").length) {
     $(".nav-link").on('click', function() {
