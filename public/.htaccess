@@ -1,0 +1,6 @@
+# LiteSpeed serves files in public/ directly (they never reach app.js),
+# so the www -> non-www redirect has to live here too.
+RewriteEngine On
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://agenticdialog.com%{REQUEST_URI} [L,R=301]
