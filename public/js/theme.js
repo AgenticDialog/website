@@ -799,3 +799,53 @@
 
 
 })(jQuery);
+
+/* Demo pop-up: opens from every link to the chat app.
+   Fill in both values to switch it on. While either is empty, the links go straight to the chat app.
+   Everyone can read this file: use a visitors-only demo account, never a real or admin login. */
+(function () {
+  var DEMO_EMAIL = "demo@agenticdialog.com";
+  var DEMO_PASSWORD = "password";
+  var link = 'a[href^="https://chat.agenticdialog.com"]:not(.demo-open)';
+  var dialog;
+
+  function build() {
+    dialog = document.createElement("dialog");
+    dialog.className = "demo-dialog";
+    dialog.setAttribute("aria-labelledby", "demo-title");
+    dialog.innerHTML =
+      '<button type="button" class="demo-close" aria-label="Close">&times;</button>' +
+      '<h2 id="demo-title">Try the demo</h2>' +
+      '<p>Copy these details, then sign in to the demo.</p>' +
+      '<label for="demo-email">Email</label>' +
+      '<div class="demo-row"><input id="demo-email" readonly><button type="button" class="demo-copy" aria-label="Copy email">Copy</button></div>' +
+      '<label for="demo-password">Password</label>' +
+      '<div class="demo-row"><input id="demo-password" readonly><button type="button" class="demo-copy" aria-label="Copy password">Copy</button></div>' +
+      '<a class="demo-open" href="https://chat.agenticdialog.com/" target="_blank" rel="noopener">Open demo</a>' +
+      '<small>This is a shared demo. Please don\'t enter personal information.</small>';
+    dialog.querySelector("#demo-email").value = DEMO_EMAIL;
+    dialog.querySelector("#demo-password").value = DEMO_PASSWORD;
+    document.body.appendChild(dialog);
+
+    dialog.addEventListener("click", function (e) {
+      if (e.target === dialog || e.target.closest(".demo-close")) return dialog.close();
+      var button = e.target.closest(".demo-copy");
+      if (!button) return;
+      var input = button.previousElementSibling;
+      input.select(); // still lets the visitor copy by hand if the clipboard is blocked
+      if (!navigator.clipboard) return;
+      navigator.clipboard.writeText(input.value).then(function () {
+        button.textContent = "Copied";
+        setTimeout(function () { button.textContent = "Copy"; }, 1500);
+      }, function () {});
+    });
+  }
+
+  document.addEventListener("click", function (e) {
+    if (!DEMO_EMAIL || !DEMO_PASSWORD || !window.HTMLDialogElement) return;
+    if (e.ctrlKey || e.metaKey || e.shiftKey || !e.target.closest(link)) return;
+    e.preventDefault();
+    if (!dialog) build();
+    dialog.showModal();
+  });
+})();

@@ -1,9 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const form = document.getElementById("subscribe-form");
+  const forms = document.querySelectorAll("#subscribe-form, .subscribe-form");
 
-  if (!form) return;
-
-  form.addEventListener("submit", async function (e) {
+  forms.forEach((form) => form.addEventListener("submit", async function (e) {
     e.preventDefault();
 
     const email = this.email.value.trim();
@@ -58,5 +56,5 @@ document.addEventListener("DOMContentLoaded", () => {
 
     button.disabled = false;
     button.style.opacity = "1";
-  });
+  }));
 });

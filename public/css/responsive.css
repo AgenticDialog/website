@@ -709,3 +709,53 @@
 }
 /*(max-width: 575px)*/
 
+
+/* Header fit */
+.theme-main-menu .signup-btn-two {white-space: nowrap;}
+@media (min-width: 992px) and (max-width: 1399px) {
+  .theme-main-menu.menu-style-two {padding-left: 20px; padding-right: 20px;}
+  .theme-main-menu.menu-style-two .navbar {margin-left: 0 !important;}
+  .theme-main-menu.menu-style-two .nav-item .nav-link {margin-left: 10px; margin-right: 10px;}
+  .theme-main-menu.menu-style-two .signup-btn-two {padding: 0 20px;}
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+  .theme-main-menu.menu-style-two .login-btn-two {width: 40px; height: 40px; line-height: 40px; font-size: 20px; margin-right: 6px;}
+  .theme-main-menu.menu-style-two .top-header .logo img {max-width: 160px !important;}
+  .theme-main-menu.menu-style-two .nav-item .nav-link {font-size: 19px;}
+}
+@media (max-width: 991px) {
+  .theme-main-menu.menu-style-two .navbar-collapse {background: #8cd0ce;}
+  .theme-main-menu.menu-style-two .navbar-toggler {background: #297bbf;}
+  .theme-main-menu.menu-style-two .navbar-toggler:before, .theme-main-menu.menu-style-two .navbar-toggler:after, .theme-main-menu.menu-style-two .navbar-toggler span {background: #fff;}
+}
+@media (max-width: 575px) {
+  .theme-main-menu.menu-style-two .top-header .logo img {max-width: 120px !important;}
+  .theme-main-menu.menu-style-two .right-widget {margin-right: 8px !important;}
+  .theme-main-menu.menu-style-two .login-btn-two {width: 34px; height: 34px; line-height: 34px; font-size: 17px; margin-right: 4px;}
+}
+@media (max-width: 359px) {
+  .theme-main-menu.menu-style-two .top-header .logo img {max-width: 80px !important;}
+}
+
+/* Demo pop-up */
+.demo-dialog {width: 440px; max-width: calc(100vw - 32px); margin: auto; padding: 32px; border: 0; border-radius: 20px; background: #fff; color: #000;}
+.demo-dialog::backdrop {background: rgba(0, 0, 0, .55);}
+.demo-dialog h2 {font-size: 30px; margin: 0 40px 8px 0;}
+.demo-dialog p {font-size: 17px; line-height: 1.5; margin-bottom: 18px;}
+.demo-dialog label {display: block; font-size: 15px; font-weight: 500; margin-bottom: 4px;}
+.demo-dialog small {display: block; font-size: 14px; line-height: 1.4; color: #555;}
+.demo-row {display: flex; gap: 8px; margin-bottom: 16px;}
+.demo-row input {flex: 1; min-width: 0; height: 46px; padding: 0 14px; border: 1px solid #b9c4cc; border-radius: 10px; font-size: 16px; color: #000; background: #f6f9fa;}
+.demo-copy {width: 80px; border-radius: 10px; font-size: 15px; font-weight: 500; color: #1f5f94; background: #e3eef7;}
+.demo-close {position: absolute; top: 20px; right: 20px; width: 40px; height: 40px; border-radius: 50%; font-size: 26px; line-height: 40px; color: #000; background: #eef2f4;}
+.demo-open {display: block; margin: 6px 0 14px; border-radius: 10px; font-size: 18px; font-weight: 500; line-height: 52px; text-align: center; color: #fff; background: #297bbf;}
+.demo-open:hover {color: #fff; background: #1f5f94;}
+.demo-dialog :focus-visible {outline: 3px solid #12a39a; outline-offset: 2px;}
+@media (max-width: 575px) {
+  .demo-dialog {padding: 24px 20px;}
+  .demo-row input {padding: 0 10px;}
+  .demo-copy {width: 68px;}
+}
+@media (max-width: 359px) {
+  .demo-row input {font-size: 13px; padding: 0 8px;}
+}

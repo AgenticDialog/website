@@ -34,7 +34,7 @@
 	<!-- Main style sheet -->
 	<link rel="stylesheet" type="text/css" href="css/style.min.css" media="all" />
 	<!-- responsive style sheet -->
-	<link rel="stylesheet" type="text/css" href="css/responsive.css" media="all" />
+	<link rel="stylesheet" type="text/css" href="css/responsive.css?v=20261227" media="all" />
 	<!-- Toastify CSS -->
 	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
 
@@ -290,8 +290,8 @@
 										class="form-control border-0 border-bottom border-opacity-100 border-black rounded-0 fs-5 text-secondary-emphasis fw-medium my-2">
 										<option value="">Select annual revenue</option>
 										<option value="less_than_100k">Less than $100K/month</option>
-										<option value="100k_to_500k">$500K-$1M/month</option>
-										<option value="500k_to_1m">$500k - $1M</option>
+										<option value="100k_to_500k">$100K - $500K/month</option>
+										<option value="500k_to_1m">$500K - $1M/month</option>
 										<option value="more_than_1m">More than $1M/month</option>
 									</select>
 									<div class="help-block with-errors"></div>
@@ -361,11 +361,11 @@
 					<div class="row">
 						<div class="col-lg-5 me-auto">
 							<div class="footer-intro mb-40 me-lg-5 pe-xxl-4">
-								<h3>Connect with Agentic Dialogue for
+								<h3>Connect with Agentic Dialog for
 									<span>smarter conversations.</span>
 								</h3>
-								<form action="#" class="position-relative">
-									<input type="email" placeholder="Your email address" />
+								<form action="#" class="position-relative subscribe-form">
+									<input type="email" name="email" placeholder="Your email address" required />
 									<button class="tran3s">
 										<img src="images/icon/icon_15.svg" alt="Subscribe" class="m-auto" />
 									</button>
@@ -394,7 +394,7 @@
 									A-98, Wasim bagh, Block 13D/2, Gulshan-e-Iqbal, Karachi - 75300
 
 								</p>
-								<a href="tel:(+92)3392436842" class="tel fw-bold tran3s">0339
+								<a href="tel:+923392436842" class="tel fw-bold tran3s">0339
 									AGENTIC</a>
 								<ul class="style-none d-flex align-items-center social-icon">
 									<li>
@@ -402,7 +402,7 @@
 												class="fa-brands fa-facebook"></i></a>
 									</li>
 									<li>
-										<a href="#"><i class="fa-brands fa-twitter"></i></a>
+										<a href="https://x.com/agenticdialog" target="_blank"><i class="fa-brands fa-twitter"></i></a>
 									</li>
 									<li>
 										<a href="https://www.instagram.com/agenticdialog" target="_blank"><i
@@ -461,7 +461,8 @@
 		<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
 
 		<!-- Theme js -->
-		<script src="js/theme.js"></script>
+		<script src="js/theme.js?v=20261227"></script>
+		<script src="js/Subscriber.js?v=20261227"></script>
 		<!-- Custom js -->
 		<script src="js/contact.js"></script>
 	</div>
