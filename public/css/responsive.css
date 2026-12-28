@@ -759,3 +759,64 @@
 @media (max-width: 359px) {
   .demo-row input {font-size: 13px; padding: 0 8px;}
 }
+
+/* Layout fixes */
+@media (min-width: 1400px) and (max-width: 1499px) {
+  .container {padding-left: 30px; padding-right: 30px;}
+}
+.hero-banner-two .hero-heading {max-width: 900px; margin-left: auto; margin-right: auto;}
+@media (min-width: 1200px) and (max-width: 1399px) {.hero-banner-two .hero-heading {max-width: 700px;}}
+@media (min-width: 992px) and (max-width: 1199px) {.hero-banner-two .hero-heading {max-width: 600px;}}
+@media (min-width: 768px) {
+  .block-feature-one .card-style-one {margin: 8px;}
+}
+.inner-banner-one[style*="image-3"] {height: auto; padding: 0; aspect-ratio: 16 / 9; background-size: cover; background-position: center;}
+.about-banner-small {display: none;}
+@media (max-width: 991px) {
+  .inner-banner-one[style*="image-3"] {aspect-ratio: auto; background: #000 !important; padding: 50px 20px;}
+  .about-banner-small {display: block; max-width: 560px; margin: 0 auto; text-align: center;}
+  .about-banner-small h2 {font-size: 34px; line-height: 1.2; letter-spacing: 0; color: #fff; margin: 28px 0 18px;}
+  .about-banner-small p {font-size: 18px; line-height: 1.6; color: #fff; margin-bottom: 14px;}
+  .about-banner-pic {width: 280px; height: 280px; margin: 0 auto; border-radius: 50%; background: url(../images/About-Us-images/image-3.png) no-repeat -72px -87px / 800px 450px;}
+}
+.block-feature-twentyFive .media-wrapper {height: auto; max-height: none; padding: 0; aspect-ratio: 582 / 690; background-size: contain;}
+.footer-one .footer-nav-link a {display: block; line-height: 1.4; padding: 13px 0;}
+.contact-section-one .form-style-one .form-select {padding-left: 0;}
+.privacy-policy-section ul, .terms-section ul {list-style: disc; padding-left: 24px;}
+.privacy-policy-section ul li, .terms-section ul li {list-style: inherit;}
+
+/* Slimmer top bar and menu button on phones and tablets */
+@media (max-width: 991px) {
+  .theme-main-menu.menu-style-two .inner-content {padding-top: 6px; padding-bottom: 6px;}
+  .theme-main-menu.menu-style-two .navbar {padding-top: 0; padding-bottom: 0;}
+  .hero-banner-two .shape_01, .hero-banner-two .shape_02 {display: none;}
+  .map-banner-one, .inner-banner-one.xl-mt-90 {margin-top: 72px !important;}
+  .theme-main-menu.menu-style-two .navbar-toggler {width: 42px; height: 40px;}
+  .theme-main-menu.menu-style-two .navbar-toggler::before,
+  .theme-main-menu.menu-style-two .navbar-toggler::after,
+  .theme-main-menu.menu-style-two .navbar-toggler span {width: 22px;}
+}
+@media (min-width: 576px) and (max-width: 991px) {
+  .theme-main-menu.menu-style-two .top-header .logo img {max-width: 140px !important;}
+  .theme-main-menu.menu-style-two .login-btn-two {width: 40px; height: 40px; line-height: 40px; font-size: 20px;}
+  .theme-main-menu.menu-style-two .signup-btn-two {line-height: 40px;}
+}
+
+/* App Store button in the footer */
+.footer-one .app-store-link {
+	display: flex;
+	width: fit-content;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 20px;
+	padding: 10px 16px;
+	border-radius: 8px;
+	background: #000;
+	color: #fff;
+	font-size: 15px;
+	line-height: 20px;
+	white-space: nowrap;
+}
+.footer-one .app-store-link i { font-size: 20px; }
+.footer-one .app-store-link:hover { background: #333; }
+.footer-one .footer-contact .tel { margin-bottom: 20px; }
